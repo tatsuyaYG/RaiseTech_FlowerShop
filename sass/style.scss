@@ -4,17 +4,14 @@
 
 @use "./foundation/reset";
 @use "./foundation/function";
-@use "./foundation/mixin";
 @use "./foundation/setting";
 @use "./foundation/base";
-
-
 
 /**
   *  Layout
   * ============================ */
 
-
+@use "./layout/l-inner";
 
 /**
   *  Object
@@ -22,14 +19,18 @@
 
 /* Component ----------------*/
 
+@use "./object/component/c-title";
+@use "./object/component/c-navItem";
+@use "./object/component/c-index";
+@use "./object/component/c-margin";
 
 /* Project ------------------*/
 
+@use "./object/project/p-header";
+@use "./object/project/p-mainVisual";
+@use "./object/project/p-concept";
 
 /* Utility -------------------*/
-
 @use "./object/utility/u-desktop";
 @use "./object/utility/u-mobile";
 @use "./object/utility/u-separate";
-
-

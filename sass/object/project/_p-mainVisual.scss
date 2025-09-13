@@ -1,0 +1,43 @@
+@use "../../foundation/" as *;
+
+.p-mainVisual {
+  position: relative;
+  &__text {
+    position: absolute;
+    font-family: "EB Garamond";
+    font-size: rem(28);
+    font-weight: 600;
+    letter-spacing: rem(0.56);
+    line-height: rem(37);
+    top: 50%;
+    transform: translateY(-50%);
+    left: rem(16);
+    @include mq(md) {
+      width: 100%;
+      font-size: rem(56);
+      letter-spacing: rem(1.12);
+      line-height: rem(73);
+      padding-left: rem(32);
+    }
+    @include mq(xl) {
+      padding-left: rem(270);
+    }
+  }
+  &__img {
+    background-image: url(/image/Flower_Top_sp.png);
+    height: rem(206);
+    width: auto;
+    background-repeat: no-repeat;
+    @include mq(sm) {
+      background-image: url(/image/Flower_Top_tab.png);
+      max-height: rem(535);
+      background-size: cover;
+    }
+    @include mq(md) {
+      background-image: url(/image/Flower_Top_PC.png);
+      height: rem(535);
+      background-size: cover;
+      background-position: center;
+    }
+  }
+}

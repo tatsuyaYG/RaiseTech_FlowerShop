@@ -1,0 +1,37 @@
+@use "../../foundation/" as *;
+
+.p-header {
+  background-color: $gray;
+  &__wrap {
+    @include mq(md) {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+  &__logo {
+    font-family: "EB Garamond";
+    font-weight: 700;
+    letter-spacing: 0.64px;
+    text-align: center;
+    line-height: rem(42);
+    padding: 8px 0 6px 0;
+    @include mq(md) {
+      font-size: rem(36);
+    }
+  }
+
+  &__nav {
+    > ul {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      li {
+        width: rem(75);
+        @include mq(sm) {
+          width: rem(120);
+        }
+      }
+    }
+  }
+}

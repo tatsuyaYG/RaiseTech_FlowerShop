@@ -1,21 +1,76 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title></title>
-    <!-- リセットCSS -->
-    <link rel="stylesheet" href="https://unpkg.com/modern-css-reset/dist/reset.min.css" />
-    <!-- googleフォント -->
-    <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+    <!--リセットSCC-->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/modern-css-reset/dist/reset.min.css"
+    />
+    <!--Googleフォント-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Noto+Sans+JP:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--CSS-->
+    <link rel="stylesheet" href="/css/style.css" />
+    <!--jQuery-->
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.js"
+      integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk="
+      crossorigin="anonymous"
+    ></script>
+  </head>
 
-    <link rel="stylesheet" href="/css/style.css"/>
-    <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+  <body>
+    <header class="p-header">
+      <div class="p-header__wrap l-inner">
+        <h1 class="p-header__logo">Logo</h1>
+        <nav class="p-header__nav">
+          <ul>
+            <li class="c-navItem">Top</li>
+            <li class="c-navItem">Concept</li>
+            <li class="c-navItem">Gallery</li>
+            <li class="c-navItem">News</li>
+            <li class="c-navItem">Shop</li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="p-mainVisual">
+        <h2 class="p-mainVisual__text">Flower Shop</h2>
+        <div class="p-mainVisual__img"></div>
+      </section>
 
-
-</head>
-
-<body class="l-inner">
-
+      <section class="p-concept c-margin">
+        <div class="l-inner p-concept__grid">
+          <div class="p-concept__title">
+            <h3 class="c-title--en">Concept</h3>
+            <p class="c-title--ja">当店について</p>
+          </div>
+          <img class="p-concept__img" src="./image/Flower_Concept.png" alt="" />
+          <div class="p-concept__textArea">
+            <p class="p-concept__text--bold c-index">
+              あなたにピッタリのお花を
+            </p>
+            <p class="p-concept__text">
+              テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト
+            </p>
+            <p class="p-concept__text">
+              テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト
+            </p>
+            <p class="p-concept__text">
+              テキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>

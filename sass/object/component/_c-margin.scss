@@ -1,0 +1,11 @@
+@use "../../foundation/" as *;
+
+.c-margin {
+  padding: rem(56) 0;
+  @include mq(md) {
+    padding: rem(96) 0;
+  }
+  @include mq(lg) {
+    padding: rem(120) 0;
+  }
+}

@@ -1,0 +1,47 @@
+@use "../../foundation/" as *;
+
+.p-concept {
+  text-align: center;
+  background-color: $gray;
+  &__img {
+    width: 100%;
+    padding-top: rem(32);
+  }
+  &__text {
+    text-align: left;
+    padding-top: rem(8);
+    &--bold {
+      text-align: left;
+      font-size: rem(24);
+      font-weight: 500;
+      line-height: rem(36);
+      padding-top: rem(32);
+      padding-bottom: rem(8);
+      @include mq(md) {
+        font-size: rem(28);
+      }
+    }
+  }
+
+  //834px以上 gridレイアウト
+  &__grid {
+    @include mq(md) {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  &__title {
+    @include mq(md) {
+      grid-column: 1/3;
+      grid-row: 1/2;
+    }
+  }
+  &__img {
+    @include mq(md) {
+      padding-right: rem(40);
+    }
+    @include mq(lg) {
+      min-width: rem(537);
+    }
+  }
+}

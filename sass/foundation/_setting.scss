@@ -1,26 +1,26 @@
-@use 'sass:math';
+@use "sass:math";
 
 // インナー幅
-$innerWidth: 15200px;
+$innerWidth: 900px;
 
 // 余白
-$padding-pc: 25px;
+$padding-pc: 30px;
 $padding-sp: 20px;
 
 // フォント
-$font-main: 'Gothic A1', sans-serif;
+$font-main: "Noto Sans JP", sans-serif;
 
 // 色指定
-$black: #000;
+$black: #333;
 $white: #fff;
-$yellow: #FCFFE8;
-$blue:#BFC4F7;
-$bg: #FFF;
+$gray: #f0f0f0;
+$blue: #bfc4f7;
+$bg: #fff;
 
 // ブレイクポイント
 $breakpoints: (
-  sm: 600,
-  md: 768,
+  sm: 375,
+  md: 834,
   lg: 1024,
   xl: 1440,
 );

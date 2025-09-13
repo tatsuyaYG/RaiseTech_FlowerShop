@@ -1,0 +1,28 @@
+@use "../../foundation/" as *;
+
+.c-index {
+  display: flex;
+  align-items: center;
+  // position: relative;
+  // left: 65px;
+  // letter-spacing: 0.2em;
+  &::after {
+    content: "";
+    // display: inline-block;
+    // width: rem(40);
+    height: rem(1);
+    flex-grow: 1;
+    background-color: $black;
+    // position: absolute;
+    // top: 50%;
+    margin-left: rem(5);
+  }
+  // @include mq(sm) {
+  //   left: rem(215);
+  //   &::after {
+  //     width: rem(200);
+  //     height: rem(2);
+  //     left: rem(-215);
+  //   }
+  // }
+}
